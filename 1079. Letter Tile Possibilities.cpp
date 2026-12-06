@@ -4,9 +4,7 @@ class Solution {
         for(char c:tiles.toCharArray()){
             map.put(c,map.getOrDefault(c,0)+1);
         }
-
-        return helper(map);
-    }
+        return helper(map);}
     public static int helper(HashMap<Character,Integer>map){
         int ans=0;
         for(char chr:map.keySet()){
