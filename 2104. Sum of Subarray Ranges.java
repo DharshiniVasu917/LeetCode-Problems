@@ -23,10 +23,6 @@ class Solution {
                 int right = i - j;
                 ans -= (long) nums[j] * left * right;
             }
-
-            stack[++top] = i;
-        }
-
-        return ans;
-    }
+            stack[++top] = i;}
+        return ans;   }
 }
