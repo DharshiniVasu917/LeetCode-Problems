@@ -22,15 +22,10 @@ class Solution {
                 return true;
             }
         }
-        num = 0;
-
-        
+        num = 0;        
         for (int k = j; k < s2.length() && k < j + 3; k++) {
             if (!Character.isDigit(s2.charAt(k))) break;
             num = num * 10 + (s2.charAt(k) - '0');
-        
-            
-            
             if (solve(s1, s2, i, k + 1, diff - num)) {
                 return true;
             }
