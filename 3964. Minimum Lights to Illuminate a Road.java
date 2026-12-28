@@ -6,7 +6,6 @@ class Solution {
             if(lights[i]==0)continue;
             int left = Math.max(0, i-lights[i]);
             int right = Math.min(n, i+lights[i]+1);
-
             diff[left]+=1;
             diff[right]-=1;
         }
