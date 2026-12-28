@@ -16,7 +16,6 @@ class Solution {
         int cnt=0;
         for(int i=0;i<n;i++){
             if(diff[i]>0)continue;
-
             if(i+1<n && diff[i+1]==0){
                 diff[i]=1;
                 diff[i+1]=1;
@@ -28,8 +27,6 @@ class Solution {
                 cnt++;
             }
         }
-
         return cnt;
-
     }
 }
