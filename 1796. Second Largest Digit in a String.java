@@ -7,6 +7,7 @@ class Solution {
                 int d = c - '0';
                 if (d > first) {
                     second = first;
+                    
                     first = d;
                 } else if (d < first && d > second) second = d;
             }
